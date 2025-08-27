@@ -1,0 +1,232 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'Nunito', sans-serif;  
+}
+body{
+    text-align: center;
+}
+.bg-color{
+   /* background: hsla(236, 100%, 8%, 1);
+   background: linear-gradient(90deg, hsla(236, 100%, 8%, 1) 0%, hsla(211, 100%, 28%, 1) 100%);
+   background: -moz-linear-gradient(90deg, hsla(236, 100%, 8%, 1) 0%, hsla(211, 100%, 28%, 1) 100%);
+   background: -webkit-linear-gradient(90deg, hsla(236, 100%, 8%, 1) 0%, hsla(211, 100%, 28%, 1) 100%);
+   filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#000328", endColorstr="#00458E", GradientType=1 ); */
+
+   background: hsla(167, 68%, 73%, 1);
+   background: linear-gradient(90deg, hsla(167, 68%, 73%, 1) 0%, hsla(178, 59%, 48%, 1) 100%);
+   background: -moz-linear-gradient(90deg, hsla(167, 68%, 73%, 1) 0%, hsla(178, 59%, 48%, 1) 100%);
+   background: -webkit-linear-gradient(90deg, hsla(167, 68%, 73%, 1) 0%, hsla(178, 59%, 48%, 1) 100%);
+   filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#8DE9D5", endColorstr="#32C4C0", GradientType=1 );
+
+   color:white;
+}
+header{
+    width:100%;
+}
+.header-content{
+    font-size: 1.4rem;
+    line-height: 4rem;
+    text-shadow: 2px 2px 8px #00bcd4; 
+    /* text-shadow: 2px 2px 4px gray; */
+}
+.goals-section{
+    background-color:  #d9f4f0;
+    display:flex ;
+    align-items: center;
+    height: 3rem;
+}
+.goals-section p{
+    color:hsl(167deg 85.68% 15.69%);
+    font-size: 1.5rem;
+    padding: 2rem;
+}
+.goals-section input{
+    width:15rem;
+    text-align: center;
+    height: 1.7rem;
+    font-size: 1.1rem;
+    margin:2rem;
+}
+.check{
+    background-color:  #78c8bc;
+    border:none;
+    border-radius: 2px;
+    color:white;
+    width:1.9rem;
+    height: 1.9em;
+    margin:0.5rem;
+}
+.study{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.graph-card ,.task-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    margin-top: 2rem;
+    height: 80vh;
+    width: 90vh;
+    border-radius: 20px;
+    background-color: #d9f4f0;
+    box-shadow: 2px 2px 4px 2px rgba(116, 114, 114,0.5);
+}
+.graph-card p{
+    font-size: 1.8rem;
+    line-height: 3rem;
+    color:hsl(167deg 85.68% 15.69%);
+}
+#task-head,#card-head{
+    color:hsl(167deg 85.68% 15.69%);
+    font-size: 2.4rem;
+    padding: 2rem;
+    font-weight: 300;
+}
+.study-graph{
+    height: 50vh;
+    width: 80vh;
+    border:none;
+    border-radius: 15px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#study:hover{
+    cursor: pointer;
+    box-shadow: 2px 2px 2px 2px rgba(116, 114, 114,0.5);
+}
+.progress-circle{
+    width:10rem;
+    height: 10rem;
+    border-radius: 50%;
+    /* background-color: #abeae1; */
+    background: conic-gradient(#abeae1 0% 0%, #dbeeeb 0% 100%);
+}
+.input-box{
+    display: flex;
+    gap:0.2rem;
+}
+.dashboard input{
+    height:2rem;
+    width:14rem;
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: 1rem;
+    border-radius: 10px;
+    border: none;
+    color:hsl(167deg 85.68% 15.69%);
+}
+
+.dashboard input::placeholder{
+    color:hsl(167deg 85.68% 15.69%); /* taken from console screen from background-color*/
+    font-size: 1.1rem;
+    text-align: center;
+}
+.dashboard button{
+    height: 2rem;
+    width: 5.5rem;
+    margin-top: 1rem;
+    border-radius: 10px;
+    border:1px solid #B8E0D2;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+#study-update,#assignment-update,#workout-update{
+    margin-top: 0.3rem;
+}
+/* Task Section */
+
+.plans-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:4rem;
+}
+
+.task-content{
+    min-height: 80vh;   
+    height: auto;       
+    max-height: 90vh;   
+    overflow-y: auto;
+}
+.task-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:0.8rem;
+}
+.input-field input{
+    height:2rem;
+    border:none;
+    border-radius:5px;
+    font-size: 1.1rem;
+    margin: 0.5rem;
+}
+.input-field{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.input-field input[type="text"]{
+    width:40vh;
+}
+.input-field input[type="number"]{
+    width:4rem;
+}
+#task-btn,#reset-tasks{
+    border:none;
+    width:10rem;
+    height:2.5rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 20px;
+}
+
+.done{
+    width:4rem;
+    height:1.8rem;
+    font-size: 1.2rem;
+    margin:0.5rem;
+    border:none;
+    border-radius:12px;
+}
+
+.done:hover{
+    cursor: pointer;
+}
+/* .progress-container {
+  width: 85%;
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  margin:0rem 2rem 2rem 1rem;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%; 
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px;
+  transition: width 0.4s ease; 
+} */
+.deadlines-list{
+    background-color: #fff;
+    width:50vh;
+    height:50vh;
+    border-radius: 20px;
+}
+.deadlines-content{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: column;
+}
+
+/* Responsiveness */

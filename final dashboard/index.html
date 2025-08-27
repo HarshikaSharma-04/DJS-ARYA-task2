@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="header-content bg-color">
+            <h1>My Dashboard</h1>
+        </div>
+    </header>
+    <main>
+        <div class="goals-section">
+            <p>Goals:</p>
+            <div class="study"><input type="number" placeholder="Study hours" id="study-goal"></div>
+            <p>Sleep Hours:</p>
+            <div class="study"><input type="number" placeholder="Sleep hours" id="sleep-goal"></div>
+        </div>
+        <div class="plans-content">
+             <div class="task">
+            <div class="task-content">
+                 <h1 id="task-head">Task List</h1>
+                 <div class="task-list">
+                    <div class="input-field">
+                        <input type="text" placeholder="Task Name">
+                         <input type="number" placeholder="Hours">
+                         <button class="done bg-color">Done</button>
+                    </div>
+                    <div class="input-field">
+                        <input type="text" placeholder="Task Name">
+                         <input type="number" placeholder="Hours">
+                         <button class="done bg-color">Done</button>
+                    </div>
+                    <div class="input-field">
+                        <input type="text" placeholder="Task Name">
+                         <input type="number" placeholder="Hours" >
+                         <button class="done bg-color">Done</button>
+                    </div>
+
+                    <button id="task-btn" class="bg-color">Add Task + </button>
+                    <button id="reset-tasks" class="bg-color">Reset Tasks</button>
+
+                    
+                 </div>
+            </div>
+        </div>
+            <div class="graph-card">
+                <p id="card-head">Task Progress</p>
+                <div class="study-graph">
+                    <div id="study-circle" class="progress-circle"></div>
+                </div>
+                
+                <p id="study-update">60% work done</p>
+            </div>
+            <div class="graph-card">
+                <p id="card-head">Weekly Progress</p>
+                <div class="study-graph">
+                    <canvas id="weekly-chart"></canvas>
+                </div>
+                
+                <p id="motivation">You are unique and so is your capacity!!</p>
+            </div>
+            <div class="graph-card">
+                <p id="card-head">Sleep Hours Patern</p>
+                <div class="study-graph">
+                 <canvas id="sleep-chart"></canvas>   
+                </div>
+                
+                <p id="motivation-sleep">Sleep >> Scrolling Reels!!</p>
+            </div>
+        </div>
+       
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="dashboard.js"></script>
+
+ 
+</body>
+</html>
